@@ -17,6 +17,7 @@ export default function RecordRow({ movie, index }) {
                             alt={movie.title}
                             fill
                             className="object-cover"
+                            sizes="(max-width: 768px) 50vw, (max-width: 1200px) 20vw, 15vw"
                         />
                     </div>
                     <div>
@@ -29,13 +30,6 @@ export default function RecordRow({ movie, index }) {
                     </div>
                 </div>
             </td>
-
-            <td className="px-4 py-4 hidden md:table-cell">
-                <p className="text-xs text-gray-400 line-clamp-2 max-w-xs">
-                    {movie.overview}
-                </p>
-            </td>
-
             <td className="px-4 py-4 text-center">
                 <span className="inline-flex items-center gap-1 px-2 py-1 rounded bg-yellow-400/10 text-yellow-500 text-xs font-bold">
                     ⭐ {movie.rating?.toFixed(1)}

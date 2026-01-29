@@ -7,7 +7,7 @@ export default function QRModal({movie, onClose}) {
     if (!movie) return null
 
     const qrdata = JSON.stringify({
-        id: movie.id,
+        id_movie: movie.id,
         title: movie.title,
         overview: movie.overview,
         rating: movie.vote_average ? movie.vote_average.toFixed(2) : "N/A",
